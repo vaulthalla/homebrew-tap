@@ -1,20 +1,40 @@
-# Vaulthalla Homebrew Tap (moved)
+# Vaulthalla Homebrew tap
 
-Vaulthalla's Homebrew casks now live in the Valkyrian Labs tap,
-[valkyrianlabs/homebrew-tap](https://github.com/valkyrianlabs/homebrew-tap). Install with the full name; Homebrew taps
-`valkyrianlabs/tap` if needed and trusts the cask you name, so there is no `brew tap` or `brew trust` step:
+The Homebrew casks of [Vaulthalla](https://vaulthalla.io), for Macs with Apple Silicon. Each release updates them.
 
 | Cask | Installs | For |
 |---|---|---|
-| `valkyrianlabs/tap/vaulthalla` | Server + Desktop | local-first users, the full experience |
-| `valkyrianlabs/tap/vaulthalla-desktop` | Desktop only | users of remote vaults |
-| `valkyrianlabs/tap/vaulthalla-server` | Server only | headless and self-hosted deployments |
+| `vaulthalla/tap/vaulthalla` | Server + Desktop | local-first use on this Mac, the full experience (macOS 27 or later) |
+| `vaulthalla/tap/vaulthalla-server` | Server only | headless and self-hosted Macs (macOS 14 or later) |
+| `vaulthalla/tap/vaulthalla-desktop` | Desktop only | managing Vaulthalla nodes on other machines (macOS 27 or later) |
+
+## Install
+
+Server and Desktop together. Homebrew loads the two casks it depends on only from a trusted tap, so trust the tap once:
 
 ```sh
-brew install --cask valkyrianlabs/tap/vaulthalla
+brew trust vaulthalla/tap
+brew install --cask vaulthalla/tap/vaulthalla
 ```
 
-The `vaulthalla` cask that used to live here installed the server only, so it moves to
-`valkyrianlabs/tap/vaulthalla-server` (`tap_migrations.json`). Existing installs follow on the next `brew update`; run
-`brew upgrade --cask valkyrianlabs/tap/vaulthalla-server` once so Homebrew trusts it from then on. This repository
-stays to keep the `vaulthalla/tap` name.
+One of them alone needs no `brew trust`: name it in full and Homebrew taps `vaulthalla/tap` and trusts that cask.
+
+```sh
+brew install --cask vaulthalla/tap/vaulthalla-server
+brew install --cask vaulthalla/tap/vaulthalla-desktop
+```
+
+See [Install On macOS](https://vaulthalla.io/docs/server/macos/installation) for the rest, including the installer
+package, upgrades and removal.
+
+## Installed from `valkyrianlabs/tap`?
+
+The casks lived there until 2026-12-31. `brew update` moves an existing install here; trust this tap once so that
+Homebrew keeps upgrading it:
+
+```sh
+brew trust vaulthalla/tap
+brew update
+```
+
+`valkyrianlabs/tap` stays the home of Valkyrian Labs' other tools.
