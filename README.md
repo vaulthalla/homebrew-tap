@@ -29,10 +29,11 @@ package, upgrades and removal.
 
 ## Installed from `valkyrianlabs/tap`?
 
-The casks lived there until 2026-12-31. `brew update` moves an existing install here; trust this tap once so that
-Homebrew keeps upgrading it:
+The casks lived there until 2026-12-31. Switch an existing install to this tap once; until you do, Homebrew offers no
+more upgrades. Nothing is reinstalled:
 
 ```sh
+brew tap vaulthalla/tap
 brew trust vaulthalla/tap
 brew update
 ```
