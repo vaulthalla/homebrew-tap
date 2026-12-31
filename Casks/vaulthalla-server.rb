@@ -12,9 +12,9 @@ cask "vaulthalla-server" do
   homepage "https://vaulthalla.io/"
 
   depends_on arch: :arm64
-  depends_on macos: :sonoma
   # gpg: vault read grants (and key exports with --recipient) encrypt to OpenPGP keys with the system GnuPG.
   depends_on formula: "gnupg"
+  depends_on macos: :sonoma
 
   pkg "vaulthalla-#{version}-arm64.pkg"
 

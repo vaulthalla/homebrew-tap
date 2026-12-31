@@ -1,8 +1,8 @@
 # Homebrew meta cask: Vaulthalla on this Mac, the server and the Desktop app (rendered per release by
 # tools/macos/pkg/render-cask.sh into the vaulthalla/homebrew-tap repository as Casks/vaulthalla.rb). It installs
-# nothing itself: it depends on the vaulthalla-server and vaulthalla-desktop casks, so each installs and upgrades to its
-# own latest release and neither release carries the other. A cask must download something, so this one fetches the
-# server package's .sha256 (a few bytes) and only stages it.
+# nothing itself: it depends on the vaulthalla-server and vaulthalla-desktop casks, so each installs and upgrades to
+# its own latest release and neither release carries the other. A cask must download something, so this one fetches
+# the server package's .sha256 (a few bytes) and only stages it.
 #
 # Homebrew loads a dependency cask only from a trusted tap: run `brew trust vaulthalla/tap` once first.
 cask "vaulthalla" do
