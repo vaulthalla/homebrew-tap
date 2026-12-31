@@ -1,6 +1,8 @@
 # Vaulthalla Homebrew tap
 
 The Homebrew casks of [Vaulthalla](https://vaulthalla.io), for Macs with Apple Silicon. Each release updates them.
+Linux installs come from the Valkyrian Labs APT repository at `apt.valkyrianlabs.com` (also served as
+`apt.vaulthalla.sh`); nothing here targets Linux.
 
 | Cask | Installs | For |
 |---|---|---|
